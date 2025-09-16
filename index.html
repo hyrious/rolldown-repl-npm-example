@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rolldown REPL NPM Example</title>
+  <link rel="stylesheet" href="./dist/main.css">
+</head>
+<body>
+  <main>
+    <header>
+      Rolldown REPL NPM Example
+    </header>
+    <article>
+      <label for="$input">index.tsx</label>
+      <textarea id="$input" spellcheck="false" disabled>import {jsx} from 'preact/jsx-runtime'
+console.log(jsx)
+</textarea>
+    </article>
+    <article>
+      <label for="$output">Output</label>
+      <textarea id="$output" spellcheck="false" readonly></textarea>
+    </article>
+  </main>
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>

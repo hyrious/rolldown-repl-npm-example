@@ -1,0 +1,43 @@
+@import "sanitize.css";
+@import "sanitize.css/forms.css";
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  height: 100%;
+  display: grid;
+  grid-template: auto 1fr / repeat(2, 1fr);
+}
+
+header {
+  grid-column: span 2;
+  padding: 13px 13px 0;
+  display: flex;
+  align-items: center;
+  font-size: 1.2em;
+}
+
+article {
+  margin: 13px 5px;
+  border: 1px solid #888;
+  border-radius: 5px;
+  display: grid;
+  grid-template: auto 1fr / none;
+
+  > label {
+    line-height: 28px;
+    padding: 0 8px;
+  }
+
+  > textarea {
+    padding: 0 8px;
+    border: none;
+    font: 14px/18px monospace;
+    resize: none;
+    outline: none;
+  }
+}

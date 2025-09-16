@@ -1,0 +1,20 @@
+{
+  "repository": "hyrious/rolldown-repl-npm-example",
+  "license": "The Unlicense",
+  "type": "module",
+  "files": [
+    "index.html",
+    "dist"
+  ],
+  "scripts": {
+    "dev": "node --watch scripts/dev.ts"
+  },
+  "devDependencies": {
+    "@hyrious/configs": "^0.1.4",
+    "@types/node": "^24.5.0",
+    "@wopjs/async-seq": "^0.1.2",
+    "rolldown": "1.0.0-beta.38",
+    "sanitize.css": "^13.0.0",
+    "sirv": "^3.0.2"
+  }
+}
